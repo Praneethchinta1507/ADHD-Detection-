@@ -1,0 +1,9 @@
+Name: Praneeth 
+Age: 20
+
+--- Session ---
+Total Blinks: 20
+Mean Interval: 0.650s
+Std Dev: 1.185s
+Variability Score: 1.825
+Accuracy: 0.0%
